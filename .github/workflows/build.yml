@@ -79,7 +79,7 @@ jobs:
           pubkey: 'https://gitlab.com/fedora/ostree/ci-test/-/raw/main/quay.io-fedora-ostree-desktops.pub'
 
       - name: Build wayblue
-        uses: blue-build/github-action@fb86c457fd3d0e13d5e9c1875c6305cf28b09234 # v1.14.0
+        uses: blue-build/github-action@cd59e39f9f0d64b4db00d337e097e26cf2fa3e2f # v1.14.1
         with:
           cli_version: v0.9.37
           recipe: ${{ matrix.recipe }}
