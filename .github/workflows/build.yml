@@ -94,3 +94,5 @@ jobs:
           use_cache: false
           retry_push_count: 3
           verify_install: true
+          build_opts: "--no-sign"
+
