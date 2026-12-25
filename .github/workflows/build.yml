@@ -75,8 +75,8 @@ jobs:
         uses: EyeCantCU/cosign-action/verify@58722a084c82190b57863002d494c91eabbe9e79 # v0.3.0
         with:
           containers: ${{ env.BASE_IMAGE_NAME }}:${{ env.IMAGE_MAJOR_VERSION }}
-          registry: 'quay.io/fedora-ostree-desktops'
-          pubkey: 'https://gitlab.com/fedora/ostree/ci-test/-/raw/main/quay.io-fedora-ostree-desktops.pub'
+          registry: 'quay.io/fedora-atomic-desktops-preview'
+          pubkey: 'https://forge.fedoraproject.org/atomic-desktops/bootc-preview/raw/branch/main/quay.io-fedora-atomic-desktops-preview.pub'
 
       - name: Build wayblue
         uses: blue-build/github-action@fb86c457fd3d0e13d5e9c1875c6305cf28b09234 # v1.14.0
