@@ -18,6 +18,11 @@ jobs:
           - recipe-hyprland.yml
           - recipe-hyprland-nvidia.yml
           - recipe-hyprland-nvidia-open.yml
+          - recipe-river.yml
+          - recipe-wayfire
+          - recipe-sway
+          - recipe-qtile
+          - recipe-niri
 
     steps:
       - name: Checkout repo
